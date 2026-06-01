@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+data/temp_uploads/
+data/enrolled_images/
+data/embeddings/
+Face-Detection-Model-/
